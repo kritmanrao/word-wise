@@ -1,0 +1,64 @@
+{
+  "cities": [
+    {
+      "id": "Kunda",
+      "cityName": "Kunda",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-10-18T19:17:51.272Z",
+      "notes": "this is new rhis ",
+      "position": {
+        "lat": "25.68357295761467",
+        "lng": "81.45263671875001"
+      }
+    },
+    {
+      "id": "Bheriganga",
+      "cityName": "Bheriganga",
+      "country": "Nepal",
+      "emoji": "🇳🇵",
+      "date": "2025-10-18T19:18:09.351Z",
+      "notes": "",
+      "position": {
+        "lat": "28.402611868773175",
+        "lng": "81.76025390625001"
+      }
+    },
+    {
+      "id": "Mahmudabad",
+      "cityName": "Mahmudabad",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-10-18T19:34:00.286Z",
+      "notes": "",
+      "position": {
+        "lat": "27.28992312216216",
+        "lng": "81.07910156250001"
+      }
+    },
+    {
+      "id": "Kanpur",
+      "cityName": "Kanpur",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-10-18T19:35:16.073Z",
+      "notes": "",
+      "position": {
+        "lat": "26.32799727564713",
+        "lng": "80.31005859375"
+      }
+    },
+    {
+      "id": "Karhal",
+      "cityName": "Karhal",
+      "country": "India",
+      "emoji": "🇮🇳",
+      "date": "2025-10-18T19:37:59.700Z",
+      "notes": "",
+      "position": {
+        "lat": "26.99632417193905",
+        "lng": "78.99169921875001"
+      }
+    }
+  ]
+}
